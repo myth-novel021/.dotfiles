@@ -13,7 +13,7 @@
       specialArgs = { inherit inputs; };
       modules = [
         ./configuration.nix
-        nixvim.homeModules.nixvim
+        nixvim.nixosModules.nixvim
 
         home-manager.nixosModules.home-manager {
           home-manager.extraSpecialArgs = { inherit inputs; };
