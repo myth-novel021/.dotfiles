@@ -97,13 +97,6 @@
 	"elfdpkmfllnhhgnicaaeacbilcallpbd"
       ];
     };
-#    nixvim = {
-#      enable = true;
-#      defaultEditor = true;
-#      viAlias = true;
-#      vimAlias = true;
-#      colorschemes.catppuccin.enable = true;
-#    };
   };
 
   services.fusuma = {
@@ -170,7 +163,7 @@
       };
     };
 
-        nixvim = {
+    nixvim = {
       enable = true;
       version.enableNixpkgsReleaseCheck = false;
       defaultEditor = true;
