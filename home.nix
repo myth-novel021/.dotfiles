@@ -1,10 +1,6 @@
 { pkgs, inputs, ...}:
 
 {
-  imports = [
-    ./nixvim.nix
-  ]
-
   home.username = "rei";
   home.homeDirectory = "/home/rei";
   home.packages = with pkgs; [
