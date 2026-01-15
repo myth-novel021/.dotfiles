@@ -50,6 +50,7 @@
     wezterm
     yazi
     bottom
+    taskwarrior3
 
     # programing-lang
     rustup
