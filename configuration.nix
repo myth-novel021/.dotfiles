@@ -162,6 +162,7 @@
 
 
   programs = {
+      zsh.enable = true;
 
       nixvim = {
       enable = true;

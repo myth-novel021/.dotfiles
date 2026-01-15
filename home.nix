@@ -50,7 +50,6 @@
     wezterm
     yazi
     bottom
-    adb
 
     # programing-lang
     rustup
