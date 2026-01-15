@@ -67,7 +67,7 @@
     enable = true;
     desktopManager.budgie = {
       enable = true;
-      extraGSettingsDverrides = ''
+      extraGSettingsOverrides = ''
         [org.budgie.mutter]
         experimental-features=['scale-monitor-framebuffer','xwayland0-native-scaling']
       '';
