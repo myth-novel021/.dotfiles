@@ -78,6 +78,7 @@
     vimPlugins.typst-preview-nvim
     notion-app
     obsidian
+    logseq
 
     # typst
     typst
