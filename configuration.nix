@@ -357,7 +357,7 @@
               {
                 name = "default";
                 path = "/home/rei/Documents/Obsidian";
-              };
+              }
             ];
           };
         };
