@@ -347,6 +347,19 @@
         web-devicons.enable = true;
         typst-vim.enable = true;
         typst-preview.enable = true;
+        obsidian = {
+          enable = true;
+          completion = {
+            new_notes_location = "current_dir";
+            nvim_cmp = true;
+            workspaces = [
+              {
+                name = "obsidian";
+                path = "/home/rei/Documents/obsidian";
+              }
+            ]
+          }
+        }
       };
     };
 
