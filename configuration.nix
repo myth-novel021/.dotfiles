@@ -222,6 +222,22 @@
       };
 
       plugins = {
+        lsp = {
+          enable = true;
+          servers = {
+            nixd.enable = true;
+          };
+        };
+        cmp = {
+          enable = true;
+          autoEnableSources = true;
+          settings.sources = [
+            { name = "nvim_lsp"; }
+            { name = "path"; }
+            { name = "buffer"; }
+            { name = "cmdline"; }
+          ];
+        };
         barbar.enable = true;
         lualine.enable = true;
         nvim-autopairs.enable = true;
