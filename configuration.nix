@@ -358,8 +358,8 @@
                 path = "/home/rei/Documents/obsidian";
               }
             ]
-          }
-        }
+          };
+        };
       };
     };
 
