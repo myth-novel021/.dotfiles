@@ -354,7 +354,6 @@
         web-devicons.enable = true;
         typst-vim.enable = true;
         typst-preview.enable = true;
-        obsidian.enable = true;
       };
     };
 
