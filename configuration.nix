@@ -357,7 +357,7 @@
                 name = "obsidian";
                 path = "/home/rei/Documents/obsidian";
               }
-            ]
+            ];
           };
         };
       };
