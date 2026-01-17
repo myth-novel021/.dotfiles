@@ -193,11 +193,11 @@
         }
         {
           key = "<C-d>";
-          action = "^vbsDEADLINE: < D>"
+          action = "^vbsDEADLINE: < D>";
         }
         {
           key = "<C-s>";
-          action = "^vbsSCHEDULED: < D>"
+          action = "^vbsSCHEDULED: < D>";
         }
       ];
 
