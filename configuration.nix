@@ -349,14 +349,15 @@
         typst-preview.enable = true;
         obsidian = {
           enable = true;
-          completion = {
-            new_notes_location = "current_dir";
-            nvim_cmp = true;
+          settings = {
+            completion = {
+              nvim_cmp = true;
+            };
             workspaces = [
               {
-                name = "obsidian";
-                path = "/home/rei/Documents/obsidian";
-              }
+                name = "default";
+                path = "/home/rei/Documents/Obsidian";
+              };
             ];
           };
         };
