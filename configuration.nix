@@ -178,18 +178,29 @@
 
       keymaps = [
         {
-          key = "<M-h>";
-          action = "[b";
-          mode = ["n"];
-        }
-        {
-          key = "<M-l>";
-          action = "b]";
-          mode = ["n"];
-        }
-        {
           key = "<C-o>";
           action = ":Oil --float<CR>";
+          mode = ["n"];
+        }
+        {
+          key = "<C-n>";
+          action = ":Obsidian template memo";
+          mode = ["n"];
+        }
+        {
+          key = "<C-d>";
+          action = ":Obsidian template TODO";
+          mode = ["n"];
+        }
+        {
+          key = "<C-s>";
+          action = ":Obsidian template schedule";
+          mode = ["n"];
+        }
+        {
+          key = "<C-p>";
+          action = ":ObsidianToday";
+          mode = ["n"];
         }
       ];
 
@@ -380,9 +391,9 @@
               time_format = "%H:%M";
             };
             daily_notes = {
-              folder = "/DailyNotes";
+              folder = "/";
               date_format = "%Y-%m-%d";
-              template = "daily_note_template.md";
+              template = "dairy.md";
             };
           };
         };
