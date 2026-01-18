@@ -235,7 +235,6 @@
             { name = "nvim_lsp"; }
             { name = "path"; }
             { name = "buffer"; }
-            { name = "cmdline"; }
           ];
         };
         barbar.enable = true;
