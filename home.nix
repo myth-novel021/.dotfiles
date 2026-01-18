@@ -160,7 +160,6 @@
         econf = "cd ~/.dotfiles/ && vi ~/.dotfiles/configuration.nix";
         ehome = "cd ~/.dotfiles/ && vi ~/.dotfiles/home.nix";
         upgrade = "sudo nix-channel --update && sudo nixos-rebuild switch --upgrade";
-
       };
     };
 
