@@ -191,17 +191,10 @@
           key = "<C-o>";
           action = ":Oil --float<CR>";
         }
-        {
-          key = "<C-d>";
-          action = "^vbsDEADLINE: < D>";
-        }
-        {
-          key = "<C-s>";
-          action = "^vbsSCHEDULED: < D>";
-        }
       ];
 
       opts = {
+        legacy_commands = false;
         fileencoding = "utf-8";
         encoding = "utf-8";
         hidden = true;
