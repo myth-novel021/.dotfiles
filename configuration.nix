@@ -376,7 +376,7 @@
               }
             ];
             templates = {
-              folder = "Templates";
+              folder = "Template";
               date_format = "%Y-%m-%d";
               time_format = "%H:%M";
             };
