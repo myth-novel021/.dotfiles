@@ -184,22 +184,22 @@
         }
         {
           key = "<C-n>";
-          action = ":Obsidian template memo";
+          action = ":Obsidian template memo<CR>";
           mode = ["n"];
         }
         {
           key = "<C-d>";
-          action = ":Obsidian template TODO";
+          action = ":Obsidian template TODO<CR>";
           mode = ["n"];
         }
         {
           key = "<C-s>";
-          action = ":Obsidian template schedule";
+          action = ":Obsidian template schedule<CR>";
           mode = ["n"];
         }
         {
           key = "<C-p>";
-          action = ":ObsidianToday";
+          action = ":Obsidian today<CR>";
           mode = ["n"];
         }
       ];
