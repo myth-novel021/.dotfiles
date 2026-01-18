@@ -392,7 +392,7 @@
             };
             daily_notes = {
               folder = "/";
-              date_format = "%Y-%m-%d";
+              date_format = "Diary-%Y-%m-%d";
               template = "dairy.md";
             };
           };
