@@ -379,6 +379,11 @@
               date_format = "%Y-%m-%d";
               time_format = "%H:%M";
             };
+            daily_notes = {
+              folder = "/DailyNotes";
+              date_format = "%Y-%m-%d";
+              template = "daily_note_template.md";
+            };
           };
         };
       };
