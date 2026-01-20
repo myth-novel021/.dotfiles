@@ -243,6 +243,17 @@
       };
 
       plugins = {
+        trouble = {
+          enable = true;
+          settings = {
+            auto_close = true;
+            auto_preview = true;
+            auto_refresh = true;
+            follow = true;
+            indent_guides = true;
+
+          };
+        };
         lsp = {
           enable = true;
           servers = {
