@@ -262,7 +262,7 @@
             rust_analyzer.enable = true;
             marksman.enable = true;
             ccls.enable = true;
-            typst-lsp.enable = true;
+            typst_lsp.enable = true;
           };
         };
         cmp = {
