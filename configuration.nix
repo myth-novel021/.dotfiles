@@ -259,10 +259,8 @@
           enable = true;
           servers = {
             nixd.enable = true;
-            rust_analyzer.enable = true;
             marksman.enable = true;
             ccls.enable = true;
-            typst_lsp.enable = true;
           };
         };
         cmp = {
