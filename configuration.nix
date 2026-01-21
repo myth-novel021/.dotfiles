@@ -1,4 +1,4 @@
-{ config, lib, pkgs, ... }:
+{  lib, pkgs, ... }:
 
 {
   imports =
@@ -243,6 +243,7 @@
       };
 
       plugins = {
+        lsp-lines.enable = true;
         trouble = {
           enable = true;
           settings = {
@@ -258,6 +259,10 @@
           enable = true;
           servers = {
             nixd.enable = true;
+            rust_analyzer.enable = true;
+            marksman.enable = true;
+            ccls.enable = true;
+            typst-lsp.enable = true;
           };
         };
         cmp = {
