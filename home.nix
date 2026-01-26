@@ -1,5 +1,9 @@
 { pkgs, inputs, ...}:
 
+imports = [
+  ./xdg-mime-apps.nix
+];
+
 {
   home.username = "rei";
   home.homeDirectory = "/home/rei";
