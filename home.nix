@@ -1,10 +1,12 @@
 { pkgs, inputs, ...}:
 
-imports = [
-  ./xdg-mime-apps.nix
-];
-
 {
+
+  imports = [
+    ./xdg-mime-apps.nix
+  ];
+
+
   home.username = "rei";
   home.homeDirectory = "/home/rei";
   home.packages = with pkgs; [
