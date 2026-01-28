@@ -10,10 +10,14 @@
   outputs = {self, nixpkgs, nixvim, home-manager}@inputs: {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
-      specialArgs = { inherit inputs; config.allowUnfree = true;};
+      specialArgs = { inherit inputs;};
       modules = [
         ./configuration.nix
         nixvim.nixosModules.nixvim
+
+        {
+          nixpkgs.config.allowUnfree = true;
+        }
 
         home-manager.nixosModules.home-manager {
           home-manager.extraSpecialArgs = { inherit inputs; };
