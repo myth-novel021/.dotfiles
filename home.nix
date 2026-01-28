@@ -176,6 +176,11 @@
     };
     vscode = {
       enable = true;
+      extensions = with pkgs.vscode-extension; [
+        ms-vscode.cpptools
+        firefox-devtools.vscode-firefox-debug
+
+      ];
     };
   };
 
