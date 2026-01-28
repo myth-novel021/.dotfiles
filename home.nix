@@ -174,14 +174,6 @@
       batwatch
       ];
     };
-    vscode = {
-      enable = true;
-      extensions = with pkgs.vscode-extensions; [
-        ms-vscode.cpptools
-        firefox-devtools.vscode-firefox-debug
-
-      ];
-    };
   };
 
   home.stateVersion = "25.11";
