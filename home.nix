@@ -83,7 +83,6 @@
     vimPlugins.typst-preview-nvim
     notion-app
     obsidian
-    logseq
 
     # typst
     typst
@@ -175,6 +174,9 @@
       batwatch
       ];
     };
+    vscode = {
+      enable = true;
+    }
   };
 
   home.stateVersion = "25.11";
