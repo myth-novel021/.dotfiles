@@ -176,7 +176,7 @@
     };
     vscode = {
       enable = true;
-      extensions = with pkgs.vscode-extension; [
+      extensions = with pkgs.vscode-extensions; [
         ms-vscode.cpptools
         firefox-devtools.vscode-firefox-debug
 
