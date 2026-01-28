@@ -21,7 +21,6 @@
     jamesdsp-pulse
     bottles-unwrapped
     fsearch
-    albert
     qgis
     android-studio-full
     dconf-editor
@@ -174,7 +173,6 @@
       batwatch
       ];
     };
-
   };
 
   home.stateVersion = "25.11";
