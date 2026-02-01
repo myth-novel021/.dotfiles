@@ -4,7 +4,6 @@
 
   imports = [
     ./xdg-mime-apps.nix
-    ./ulauncher.nix
   ];
 
   home.username = "rei";
@@ -91,6 +90,18 @@
     # entertainment
     discord
     steam
+
+    #dependecies
+    python3.withPackages.google
+    python3.withPackages.pytz
+    python3.withPackages.pint
+    python3.withPackages.simpleeval
+    python3.withPackages.requests
+    python3.withPackages.parsdatetime
+    python3.withPackages.google-api-python-client
+    python3.withPackages.google-auth-oauthlib
+    python3.withPackages.pydbus
+    python3.withPackages.pygobject3
   ];
 
   programs = {
