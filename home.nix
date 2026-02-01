@@ -92,16 +92,16 @@
     steam
 
     #dependecies
-    python3.withPackages.google
-    python3.withPackages.pytz
-    python3.withPackages.pint
-    python3.withPackages.simpleeval
-    python3.withPackages.requests
-    python3.withPackages.parsdatetime
-    python3.withPackages.google-api-python-client
-    python3.withPackages.google-auth-oauthlib
-    python3.withPackages.pydbus
-    python3.withPackages.pygobject3
+    python313Packages.google
+    python313Packages.pytz
+    python313Packages.pint
+    python313Packages.simpleeval
+    python313Packages.requests
+    python313Packages.parsdatetime
+    python313Packages.google-api-python-client
+    python313Packages.google-auth-oauthlib
+    python313Packages.pydbus
+    python313Packages.pygobject3
   ];
 
   programs = {
