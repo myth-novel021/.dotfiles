@@ -102,6 +102,7 @@
     python313Packages.google-auth-oauthlib
     python313Packages.pydbus
     python313Packages.pygobject3
+    python313Packages.babel
   ];
 
   programs = {
