@@ -97,7 +97,7 @@
     python313Packages.pint
     python313Packages.simpleeval
     python313Packages.requests
-    python313Packages.parsdatetime
+    python313Packages.parsedatetime
     python313Packages.google-api-python-client
     python313Packages.google-auth-oauthlib
     python313Packages.pydbus
