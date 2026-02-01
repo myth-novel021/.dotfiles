@@ -4,6 +4,7 @@
 
   imports = [
     ./xdg-mime-apps.nix
+    ./ulauncher.nix
   ];
 
   home.username = "rei";
