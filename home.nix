@@ -89,7 +89,6 @@
 
     # entertainment
     discord
-    steam
 
     #dependecies
     python313Packages.google

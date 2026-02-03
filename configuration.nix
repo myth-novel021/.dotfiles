@@ -441,6 +441,7 @@
     };
 
     nix-ld.enable = true;
+    steam.enable = true;
   };
 
   programs.dconf.profiles.user = {
