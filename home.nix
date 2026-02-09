@@ -26,6 +26,7 @@
     dconf-editor
     nmap
     noisetorch
+    copyq
 
     #Command
     zip
@@ -114,6 +115,8 @@
       ];
     };
   };
+
+  services.copyq.enable = true;
 
   services.fusuma = {
     enable = true;
