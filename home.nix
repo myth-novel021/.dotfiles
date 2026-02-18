@@ -109,6 +109,7 @@
     vivaldi = {
       enable = true;
       extensions = [
+        "abbpaepbpakcpipajigmlpnhlnbennna"
         "ponfpcnoihfmfllpaingbgckeeldkhle"
         "ioimlbgefgadofblnajllknopjboejda"
         "elfdpkmfllnhhgnicaaeacbilcallpbd"
