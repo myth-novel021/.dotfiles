@@ -27,6 +27,7 @@
     nmap
     noisetorch
     copyq
+    piper
 
     #Command
     zip
@@ -39,6 +40,7 @@
     ripgrep
     curlie
     poppler-utils
+    git-lfs
     
     #wine
     wineWowPackages.stable
