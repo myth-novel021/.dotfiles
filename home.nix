@@ -27,7 +27,7 @@
     nmap
     noisetorch
     copyq
-    piper
+    piper-tts
 
     #Command
     zip
