@@ -164,6 +164,9 @@
       defaultEditor = true;
       viAlias = true;
       vimAlias = true;
+
+      clipboard.providers.xclip.enable = true;
+
       colorschemes.catppuccin = {
         enable = true;
         settings.flavour = "macchiato";
