@@ -133,6 +133,7 @@
 
   environment.systemPackages = with pkgs; [
     brightnessctl
+    xclip
   ];
 
   environment.budgie.excludePackages = with pkgs; [
