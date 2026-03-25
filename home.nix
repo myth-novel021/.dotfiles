@@ -28,6 +28,7 @@
     noisetorch
     copyq
     piper-tts
+    xplorer
 
     #Command
     zip
