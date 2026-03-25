@@ -28,7 +28,7 @@
     noisetorch
     copyq
     piper-tts
-    xplorer
+    spacedrive
 
     #Command
     zip
