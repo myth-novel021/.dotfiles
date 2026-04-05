@@ -80,6 +80,7 @@
     gimp3-with-plugins
     krita
     fontforge
+    xournalpp
     
     # work
     libreoffice
