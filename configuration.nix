@@ -156,6 +156,8 @@
       package = pkgs.qemu_kvm;
       runAsRoot = true;
     };
+    onBoot = "ignore";
+    onShutdown = "shutdown";
   };
 
   virtualisation.spiceUSBRedirection.enable = true;
