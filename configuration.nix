@@ -128,7 +128,7 @@
   users.defaultUserShell = pkgs.zsh;
   users.users.rei = {
     isNormalUser = true;
-    extraGroups = ["wheel" "audio" "networkmanager" "kvm"];
+    extraGroups = ["wheel" "audio" "networkmanager" "kvm" "vboxusers"];
   };
 
   environment.systemPackages = with pkgs; [
