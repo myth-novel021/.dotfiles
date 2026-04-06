@@ -128,12 +128,14 @@
   users.defaultUserShell = pkgs.zsh;
   users.users.rei = {
     isNormalUser = true;
-    extraGroups = ["wheel" "audio" "networkmanager" "kvm" "vboxusers"];
+    extraGroups = ["wheel" "audio" "networkmanager" "kvm" "libvirtd"];
   };
 
   environment.systemPackages = with pkgs; [
     brightnessctl
     xclip
+    virt-manager
+    spice-gtk
   ];
 
   environment.budgie.excludePackages = with pkgs; [
@@ -147,6 +149,18 @@
     nemo
     vlc
   ];
+
+  virtualisation.libvirtd = {
+    enable = true;
+    qemu = {
+      package = pkgs.qemu_kvm;
+      ovmf.enable = true;
+      ovmf.packages = [pkgs.OVMFFull.fd];
+      runAsRoot = true;
+    };
+  };
+
+  virtualisation.spiceUSBRedirection.enable = true;
 
   nixpkgs.config = {
     allowUnfree = true;
