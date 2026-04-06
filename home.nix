@@ -29,6 +29,7 @@
     copyq
     piper-tts
     spacedrive
+    virtualbox
 
     #Command
     zip
