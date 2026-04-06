@@ -136,6 +136,7 @@
     xclip
     virt-manager
     spice-gtk
+    virtio-win
   ];
 
   environment.budgie.excludePackages = with pkgs; [
@@ -162,8 +163,7 @@
 
   virtualisation.spiceUSBRedirection.enable = true;
 
-  services.spice-vdagentd.enable = true;
-  services.qemuGuest.enable = true;
+
 
   nixpkgs.config = {
     allowUnfree = true;
