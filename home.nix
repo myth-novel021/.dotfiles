@@ -98,10 +98,6 @@
     # entertainment
     discord
 
-    # class
-    eclipses.eclipse-jee
-    docker
-
     #dependecies
     python313Packages.google
     python313Packages.pytz
