@@ -100,6 +100,7 @@
 
     # class
     eclipses.eclipse-jee
+    (lib.lowPrio tomcat)
     docker
 
     #dependecies
