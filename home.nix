@@ -43,7 +43,6 @@
     curlie
     poppler-utils
     git-lfs
-    figlet
     
     #wine
     wineWowPackages.stable
