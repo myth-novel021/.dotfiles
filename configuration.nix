@@ -491,6 +491,10 @@
     };
   };
 
+  services.tomcat = {
+    enable = true;
+  };
+
   zramSwap = {
     enable = true;
     memoryPercent = 200;
