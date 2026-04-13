@@ -9,6 +9,7 @@
   home.username = "rei";
   home.homeDirectory = "/home/rei";
   home.packages = with pkgs; [
+
     # utils
     hunspell
     hunspellDicts.en_US-large
@@ -96,6 +97,11 @@
 
     # entertainment
     discord
+
+    # class
+    eclipses.eclipse-jee
+    tomcat
+    docker
 
     #dependecies
     python313Packages.google
