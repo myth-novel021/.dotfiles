@@ -31,6 +31,7 @@
     piper-tts
     spacedrive
     virtualbox
+    brave
 
     #Command
     zip
@@ -122,6 +123,7 @@
         "elfdpkmfllnhhgnicaaeacbilcallpbd"
       ];
     };
+
   };
 
   services.copyq.enable = true;
