@@ -5,14 +5,14 @@
     enable = true;
 
     defaultApplications = {
-      "text/html" = ["vivaldi-stable.desktop"];
-      "x-scheme-handler/http" = ["vivaldi-stable.desktop"];
-      "x-scheme-handler/https" = ["vivaldi-stable.desktop"];
-      "x-scheme-handler/about" = ["vivaldi-stable.desktop"];
-      "x-scheme-handler/unknown" = ["vivaldi-stable.desktop"];
+      "text/html" = ["brave-browser.desktop"];
+      "x-scheme-handler/http" = ["brave-browser.desktop"];
+      "x-scheme-handler/https" = ["brave-browser.desktop"];
+      "x-scheme-handler/about" = ["brave-browser.desktop"];
+      "x-scheme-handler/unknown" = ["brave-browser.desktop"];
       "x-scheme-handler/settings" = ["io.elementary.settings.desktop"];
       "inode/directory" = ["yazi.desktop"];
-      "application/pdf" = ["vivaldi-stable.desktop"];
+      "application/pdf" = ["brave-browser.desktop"];
     };
   };
 }
