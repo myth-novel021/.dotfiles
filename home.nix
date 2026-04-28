@@ -32,6 +32,7 @@
     spacedrive
     virtualbox
     brave
+    wireshark
 
     #Command
     zip
