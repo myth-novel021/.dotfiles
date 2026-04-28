@@ -32,7 +32,6 @@
     spacedrive
     virtualbox
     brave
-    wireshark
 
     #Command
     zip
@@ -191,6 +190,7 @@
         upgrade = "sudo nix-channel --update && sudo nixos-rebuild switch --upgrade";
       };
     };
+
 
     bat = {
       enable = true;
