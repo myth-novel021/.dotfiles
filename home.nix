@@ -33,6 +33,7 @@
     virtualbox
     brave
     wireshark
+    
 
     #Command
     zip
@@ -56,6 +57,7 @@
     obs-studio
     vlc
     haruna
+    xnviewmp
 
     #system
     htop
