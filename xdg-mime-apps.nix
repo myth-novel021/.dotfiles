@@ -13,6 +13,7 @@
       "x-scheme-handler/settings" = ["io.elementary.settings.desktop"];
       "inode/directory" = ["yazi.desktop"];
       "application/pdf" = ["brave-browser.desktop"];
+      "image" = ["qimgv.desktop"];
     };
   };
 }
