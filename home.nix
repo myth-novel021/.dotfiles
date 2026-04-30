@@ -57,7 +57,7 @@
     obs-studio
     vlc
     haruna
-    xnviewmp
+    qimgv
 
     #system
     htop
