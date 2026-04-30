@@ -13,7 +13,35 @@
       "x-scheme-handler/settings" = ["io.elementary.settings.desktop"];
       "inode/directory" = ["yazi.desktop"];
       "application/pdf" = ["brave-browser.desktop"];
-      "image" = ["qimgv.desktop"];
+
+      "image/apng" = ["qimgv.desktop"];
+      "image/avif" = ["qimgv.desktop"];
+      "image/bmp" = ["qimgv.desktop"];
+      "image/emf" = ["qimgv.desktop"];
+      "image/gif" = ["qimgv.desktop"];
+      "image/heif" = ["qimgv.desktop"];
+      "image/jp2" = ["qimgv.desktop"];
+      "image/jpeg" = ["qimgv.desktop"];
+      "image/jpm" = ["qimgv.desktop"];
+      "image/jpx" = ["qimgv.desktop"];
+      "image/png" = ["qimgv.desktop"];
+      "image/qoi" = ["qimgv.desktop"];
+      "image/svg+xml" = ["qimgv.desktop"];
+      "image/svg+xml-compressed" = ["qimgv.desktop"];
+      "image/tiff" = ["qimgv.desktop"];
+      "image/webp" = ["qimgv.desktop"];
+      "image/wmf" = ["qimgv.desktop"];
+
+      "video/3gpp" = ["haruna.desktop"];
+      "video/3gpp2" = ["haruna.desktop"];
+      "video/mp2t" = ["haruna.desktop"];
+      "video/mp4" = ["haruna.desktop"];
+      "video/ogg" = ["haruna.desktop"];
+      "video/vnd.avi" = ["haruna.desktop"];
+      "video/mpeg" = ["haruna.desktop"];
+      "video/vnd.youtube.yt" = ["haruna.desktop"];
+      "video/webm" = ["haruna.desktop"];
+      "video/x-mjpeg" = ["haruna.desktop"];
     };
   };
 }
