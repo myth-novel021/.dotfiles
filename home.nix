@@ -33,6 +33,7 @@
     virtualbox
     brave
     wireshark
+    albert
     
 
     #Command
