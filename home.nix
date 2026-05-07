@@ -17,7 +17,6 @@
     dconf-editor
     realvnc-vnc-viewer
     gnome-tweaks
-    ulauncher
     yt-dlp
     jamesdsp-pulse
     bottles-unwrapped
