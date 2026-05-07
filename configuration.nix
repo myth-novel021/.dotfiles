@@ -137,6 +137,19 @@
     virt-manager
     spice-gtk
     virtio-win
+
+    # dependencies
+    python313Packages.google
+    python313Packages.pytz
+    python313Packages.pint
+    python313Packages.simpleeval
+    python313Packages.requests
+    python313Packages.parsedatetime
+    python313Packages.google-api-python-client
+    python313Packages.google-auth-oauthlib
+    python313Packages.pydbus
+    python313Packages.pygobject3
+    python313Packages.babel
   ];
 
   environment.budgie.excludePackages = with pkgs; [
