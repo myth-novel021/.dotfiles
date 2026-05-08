@@ -32,16 +32,16 @@
       "image/webp" = ["qimgv.desktop"];
       "image/wmf" = ["qimgv.desktop"];
 
-      "video/3gpp" = ["haruna.desktop"];
-      "video/3gpp2" = ["haruna.desktop"];
-      "video/mp2t" = ["haruna.desktop"];
-      "video/mp4" = ["haruna.desktop"];
-      "video/ogg" = ["haruna.desktop"];
-      "video/vnd.avi" = ["haruna.desktop"];
-      "video/mpeg" = ["haruna.desktop"];
-      "video/vnd.youtube.yt" = ["haruna.desktop"];
-      "video/webm" = ["haruna.desktop"];
-      "video/x-mjpeg" = ["haruna.desktop"];
+      "video/3gpp" = ["org.kde.haruna.desktop"];
+      "video/3gpp2" = ["org.kde.haruna.desktop"];
+      "video/mp2t" = ["org.kde.haruna.desktop"];
+      "video/mp4" = ["org.kde.haruna.desktop"];
+      "video/ogg" = ["org.kde.haruna.desktop"];
+      "video/vnd.avi" = ["org.kde.haruna.desktop"];
+      "video/mpeg" = ["org.kde.haruna.desktop"];
+      "video/vnd.youtube.yt" = ["org.kde.haruna.desktop"];
+      "video/webm" = ["org.kde.haruna.desktop"];
+      "video/x-mjpeg" = ["org.kde.haruna.desktop"];
     };
   };
 }
