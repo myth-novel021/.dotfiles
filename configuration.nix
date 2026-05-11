@@ -183,6 +183,7 @@
       userland-proxy = false;
       ipv6 = true;
       "fixed-cidr-v6" = "fd00::/80";
+    };
   };
 
   virtualisation.spiceUSBRedirection.enable = true;
