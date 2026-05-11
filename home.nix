@@ -73,6 +73,7 @@
     gcc
     python3
     javaPackages.compiler.openjdk21
+    nodejs_24
 
     # learn
     anki
