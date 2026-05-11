@@ -33,6 +33,7 @@
     brave
     wireshark
     albert
+    winboat
     
 
     #Command
