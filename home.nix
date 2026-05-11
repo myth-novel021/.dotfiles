@@ -1,4 +1,4 @@
-{ pkgs, inputs, ...}:
+{ pkgs, pkgs-unstable, inputs, ...}:
 
 {
 
@@ -8,7 +8,7 @@
 
   home.username = "rei";
   home.homeDirectory = "/home/rei";
-  home.packages = with pkgs; [
+  home.packages = (with pkgs; [
 
     # utils
     hunspell
@@ -104,7 +104,14 @@
     discord
 
     #dependecies
-  ];
+  ]) ++ (with pkgs-unstable; [
+    
+    # utils
+    winboat
+  ]);
+
+
+  
 
   programs = {
     vivaldi = {
