@@ -128,7 +128,7 @@
   users.defaultUserShell = pkgs.zsh;
   users.users.rei = {
     isNormalUser = true;
-    extraGroups = ["wheel" "audio" "networkmanager" "kvm" "libvirtd"];
+    extraGroups = ["wheel" "audio" "networkmanager" "kvm" "libvirtd" "docker"];
   };
 
   environment.systemPackages = with pkgs; [
@@ -137,6 +137,8 @@
     virt-manager
     spice-gtk
     virtio-win
+    docker
+    docker-compose
 
     # dependencies
     python313Packages.google
@@ -172,6 +174,15 @@
     };
     onBoot = "ignore";
     onShutdown = "shutdown";
+  };
+
+  virtualisation.docker = {
+    enable = true;
+    daemon.settings = {
+      experimental = true;
+      userland-proxy = false;
+      ipv6 = true;
+      "fixed-cidr-v6" = "fd00::/80";
   };
 
   virtualisation.spiceUSBRedirection.enable = true;
