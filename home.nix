@@ -1,5 +1,11 @@
-{ pkgs, pkgs-unstable, inputs, ...}:
+{ pkgs, inputs, ...}:
 
+let 
+  unstable = import inputs.nixpkgs-unstable {
+    system = "x86_64-linux";
+    config.allowUnfree = true;
+  };
+in
 {
 
   imports = [
@@ -104,7 +110,7 @@
     discord
 
     #dependecies
-  ]) ++ (with pkgs-unstable; [
+  ]) ++ (with unstable; [
     
     # utils
     winboat
