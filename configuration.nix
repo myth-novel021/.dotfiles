@@ -476,6 +476,7 @@
         obsidian = {
           enable = true;
           settings = {
+            disable_frontmatter = true;
             completion = {
               nvim_cmp = true;
             };
