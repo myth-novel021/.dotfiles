@@ -251,13 +251,18 @@
           mode = ["n"];
         }
         {
-          key = "<C-k>";
+          key = "<C-e>";
           action = ":Obsidian template knowledge<CR>";
           mode = ["n"];
         }
         {
           key = "<C-a>";
           action = ":Obsidian template archive<CR>";
+          mode = ["n"];
+        }
+        {
+          key = "<C-p>";
+          action = ":Obsidian template link<CR>";
           mode = ["n"];
         }
         {
