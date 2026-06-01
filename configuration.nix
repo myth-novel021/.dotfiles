@@ -493,30 +493,35 @@
           enable = true;
           settings = {
             disable_frontmatter = false;
-            note_id_func.__raw = ''
+            note_id_func = ''
               function(title)
                 return os.date("%Y%m%d_%H%M%S")
               end
             '';
-            note_builder.__raw = ''
-            local path = spec.dir / tostring(spec.id)
-            local note = require("obsidian.note").new(spec.id, path, spec.title, spec.dir)
 
-            if not note:has_frontmatter() then
-              if spec.title ~= nil and spec.title ~= "" then
-                note:add_field("title", spec.title)
-              end
+            note_builder = ''
+              function(spec)
+                local path = spec.dir / tostring(spec.id)
+                local note = require("obsidian.note").new(spec.id, path, spec.title, spec.dir)
 
-              local current_buffer = vim.api.nvim_get_current_buf()
-              local client = require("obsidian").get_client()
-              local current_note = client:parse_note(current_buffer)
+                if not note:has_frontmatter() then
+                  if spec.title ~= nil and spec.title ~= "" then
+                    note:add_field("title", spec.title)
+                  end
 
-              if current_note and current_note.tags then
-                for _, tag in ipairs(current_note.tags) do 
-                  note:add_tag(tag)
+                  local current_buffer = vim.api.nvim_get_current_buf()
+                  local client = require("obsidian").get_client()
+                  local current_note = client:parse_note(current_buffer)
+
+                  if current_note and current_note.tags then
+                    for _, tag in ipairs(current_note.tags) do
+                      note:add_tag(tag)
+                    end
+                  end
                 end
+
+                return note
               end
-            end
             '';
             completion = {
               nvim_cmp = true;
