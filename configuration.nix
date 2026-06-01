@@ -140,7 +140,7 @@
     virtio-win
     docker
     docker-compose
-    freerdp3
+    freerdp
 
     # dependencies
     python313Packages.google
