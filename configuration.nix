@@ -495,7 +495,7 @@
             disable_frontmatter = true;
             note_id_func.__raw = ''
             function(title)
-              return os.date("%y%m%d_%H%M%S")
+              return os.date("%Y%m%d_%H%M%S")
             end
             '';
             title_func.__raw = ''
