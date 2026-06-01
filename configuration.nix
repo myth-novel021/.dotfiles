@@ -140,6 +140,7 @@
     virtio-win
     docker
     docker-compose
+    freerdp3
 
     # dependencies
     python313Packages.google
@@ -245,8 +246,13 @@
           mode = ["n"];
         }
         {
-          key = "<C-p>";
-          action = ":Obsidian today<CR>";
+          key = "<C-c>";
+          action = ":Obsidian template scrap<CR>";
+          mode = ["n"];
+        }
+        {
+          key = "<C-y>";
+          action = ":ObsidianToday<CR>";
           mode = ["n"];
         }
         {
@@ -476,7 +482,16 @@
         obsidian = {
           enable = true;
           settings = {
-            disable_frontmatter = true;
+            note_frontmatter_func  = ''
+              function(note)
+                if note.metadata ~= nil and not vim.tbl_isempty(note.metadata) then
+                  for k, v in pairs(note.metadata) do
+                    out[k] = v
+                  end
+                end
+              end
+            '';
+            disable_frontmatter = false;
             completion = {
               nvim_cmp = true;
             };
