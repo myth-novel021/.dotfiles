@@ -493,19 +493,16 @@
           enable = true;
           settings = {
             disable_frontmatter = true;
-            /**
             note_id_func.__raw = ''
-              function(title)
-                if title ~= nil then
-                  return title:gsub("[|/\\]","-")
-
-                else 
-                  return tostring(os.time()) 
-                end 
-              end
-
+            function(title)
+              return os.date("%y%m%d_%H%M%S")
+            end
             '';
-            **/
+            title_func.__raw = ''
+              function(note)
+                return ""
+              end
+            '';
             completion = {
               nvim_cmp = true;
             };
