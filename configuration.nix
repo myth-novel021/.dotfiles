@@ -251,8 +251,18 @@
           mode = ["n"];
         }
         {
+          key = "<C-k>";
+          action = ":Obsidian template knowledge<CR>";
+          mode = ["n"];
+        }
+        {
+          key = "<C-a>";
+          action = ":Obsidian template archive<CR>";
+          mode = ["n"];
+        }
+        {
           key = "<C-y>";
-          action = ":ObsidianToday<CR>";
+          action = ":Obsidian today<CR>";
           mode = ["n"];
         }
         {
@@ -482,16 +492,18 @@
         obsidian = {
           enable = true;
           settings = {
-            note_frontmatter_func  = ''
-              function(note)
-                if note.metadata ~= nil and not vim.tbl_isempty(note.metadata) then
-                  for k, v in pairs(note.metadata) do
-                    out[k] = v
-                  end
-                end
+            disable_frontmatter = true;
+            note_id_func = ''
+              function(title)
+                if title ~= nil then
+                  return title:gsub("[|/\\]","-")
+
+                else 
+                  return tostring(os.time()) 
+                end 
               end
+
             '';
-            disable_frontmatter = false;
             completion = {
               nvim_cmp = true;
             };
