@@ -493,10 +493,12 @@
           enable = true;
           settings = {
             disable_frontmatter = true;
-            note_id_func.__raw = ''
-            function(title)
-              return os.date("%Y%m%d_%H%M%S")
-            end
+            note_path_func.__raw = ''
+              function(spec)
+                local filename = os.date("%Y%m%d_%H%M%S")
+                local path = spec.dir/filename
+                return path:with_suffix(".md")
+              end
             '';
             title_func.__raw = ''
               function(note)
