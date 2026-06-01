@@ -493,7 +493,7 @@
           enable = true;
           settings = {
             disable_frontmatter = false;
-            note_id_func = ''
+            title_func = ''
               function(title)
                 return os.date("%Y%m%d_%H%M%S")
               end
