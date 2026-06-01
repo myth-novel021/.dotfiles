@@ -492,33 +492,38 @@
         obsidian = {
           enable = true;
           settings = {
-            disable_frontmatter = true;
             note_path_func.__raw = ''
-              function(spec)
-                local filename = os.date("%Y%m%d_%H%M%S")
-                local path = spec.dir/filename
-                return path:with_suffix(".md")
-              end
+               function(spec)
+                 local filename = os.date("%Y%m%d_%H%M%S")
+                 local path = spec.dir / filename
+                 return path:with_suffix(".md")
+               end
             '';
-            note_frontmatter_func = ''
+
+            note_frontmatter_func.__raw = ''
               function(note)
-                local out = { id = note.id, aliases = note.aliases, tags = note.tags or {}}
+                local out = { 
+                  id = note.id, 
+                  title = note.title, aliases = note.aliases, 
+
+                  tags = note.tags or {} 
+                }
 
                 local current_tags = {}
                 local lines = vim.api.nvim_buf_get_lines(0, 0, -1, false)
-
+                
                 local in_frontmatter = false
-                for _, line in ipairs(lines) do 
+                for _, line in ipairs(lines) do
                   if line:match("^---") then
                     if not in_frontmatter then
                       in_frontmatter = true
-                    else 
+                    else
                       break
                     end
                   elseif in_frontmatter then
                     local inline_tags = line:match("^tags%s*:%s*%[(.-)%]")
                     if inline_tags then
-                      for tag in inline_tags:gmatch("[^,%s]*") do 
+                      for tag in inline_tags:gmatch("[^,%s]+") do
                         table.insert(current_tags, tag:gsub('"', ""):gsub("'", ""))
                       end
                     elseif line:match("^%s*-%s*(.+)") then
@@ -530,8 +535,8 @@
 
                 if #current_tags > 0 then
                   local seen = {}
-
                   for _, t in ipairs(out.tags) do seen[t] = true end
+                  for _, t in ipairs(current_tags) do
                     if not seen[t] then
                       table.insert(out.tags, t)
                       seen[t] = true
@@ -541,7 +546,8 @@
 
                 return out
               end
-            '';
+            '';   
+            disable_frontmatter = true;
             completion = {
               nvim_cmp = true;
             };
