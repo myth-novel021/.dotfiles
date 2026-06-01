@@ -492,14 +492,6 @@
         obsidian = {
           enable = true;
           settings = {
-            note_path_func.__raw = ''
-               function(spec)
-                 local filename = os.date("%Y%m%d_%H%M%S")
-                 local path = spec.dir / filename
-                 return path:with_suffix(".md")
-               end
-            '';
-
             disable_frontmatter = true;
             completion = {
               nvim_cmp = true;
