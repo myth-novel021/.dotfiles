@@ -493,6 +493,13 @@
           enable = true;
           settings = {
             disable_frontmatter = true;
+            note_path_func.__raw = ''
+              function(spec)
+                local filename = os.date("%Y%m%d_%H%M$S")
+                local path = spec.dir/filename
+                return path:with_suffix(".md")
+              end
+            '';
             completion = {
               nvim_cmp = true;
             };
