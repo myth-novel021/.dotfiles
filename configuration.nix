@@ -493,7 +493,7 @@
           enable = true;
           settings = {
             disable_frontmatter = true;
-            note_id_func = ''
+            note_id_func.__raw = ''
               function(title)
                 if title ~= nil then
                   return title:gsub("[|/\\]","-")
