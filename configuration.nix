@@ -493,6 +493,7 @@
           enable = true;
           settings = {
             disable_frontmatter = true;
+            /**
             note_id_func.__raw = ''
               function(title)
                 if title ~= nil then
@@ -504,6 +505,7 @@
               end
 
             '';
+            **/
             completion = {
               nvim_cmp = true;
             };
