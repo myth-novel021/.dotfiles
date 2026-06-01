@@ -231,11 +231,6 @@
           mode = ["n"];
         }
         {
-          key = "<C-n>";
-          action = ":Obsidian template memo<CR>";
-          mode = ["n"];
-        }
-        {
           key = "<C-d>";
           action = ":Obsidian template TODO<CR>";
           mode = ["n"];
@@ -251,7 +246,7 @@
           mode = ["n"];
         }
         {
-          key = "<C-e>";
+          key = "<C-n>";
           action = ":Obsidian template knowledge<CR>";
           mode = ["n"];
         }
