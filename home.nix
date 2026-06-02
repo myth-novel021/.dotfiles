@@ -243,6 +243,7 @@ in
             { Text = SOLID_RIGHT_ARROW },
           }
         end)
+        config.font = wezterm.font("UDEV Gothic NFLG", {weight="Regular", stretch="Normal", style="Normal"})
         return config
         
       '';
