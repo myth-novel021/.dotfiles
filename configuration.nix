@@ -51,6 +51,7 @@
       nerd-fonts.jetbrains-mono
       migu
       corefonts
+      udev-gothic-nf
     ];
 
     fontDir.enable = true;
@@ -58,7 +59,7 @@
       defaultFonts = {
         serif = ["Noto Serif CJK JP" "Noto Color Emoji"];
         sansSerif = ["Noto Sans CJK JP" "Noto Color Emoji"];
-        monospace = ["JetBrainsMono NerdFont" "Noto Color Emoji"];
+        monospace = ["UDEV Gothic NF" "JetBrainsMono NerdFont" "Noto Color Emoji"];
         emoji = ["Noto Color Emoji"];
       };
     };

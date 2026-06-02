@@ -67,7 +67,6 @@ in
     #system
     htop
     sushi
-    wezterm
     yazi
     bottom
     taskwarrior3
@@ -115,21 +114,6 @@ in
     winboat
   ]);
 
-
-  
-
-  programs = {
-    vivaldi = {
-      enable = true;
-      extensions = [
-        "abbpaepbpakcpipajigmlpnhlnbennna"
-        "ponfpcnoihfmfllpaingbgckeeldkhle"
-        "ioimlbgefgadofblnajllknopjboejda"
-        "elfdpkmfllnhhgnicaaeacbilcallpbd"
-      ];
-    };
-
-  };
 
   services.copyq.enable = true;
 
@@ -207,6 +191,65 @@ in
 
     vscode = {
       enable = true;
+    };
+
+    wezterm = {
+      enable = true;
+      extraConfig = ''
+        local wezterm = require("wezterm")
+        local config = wezterm.config_builder()
+
+        config.automatically_reload_config = true
+        config.font_size = 12.0
+        config.use_ime = true
+        config.window_background_opacity = 0.8
+        config.color_scheme = 'tokyonight-storm'
+        config.window_decorations = "RESIZE"
+        config.hide_tab_bar_if_only_one_tab = true
+        config.window_frame = {
+          inactive_titlebar_bg = "none",
+          active_titlebar_bg = "none",
+        }
+        config.window_background_gradient = {
+          colors = {"#24283b"},
+        }
+        config.show_close_tab_button_in_tabs = false
+        config.colors = {
+          tab_bar = {
+            inactive_tab_edge = "none",
+          }
+        }
+        local SOLID_LEFT_ARROW = wezterm.nerdfonts.ple_lower_right_triangle
+        local SOLID_RIGHT_ARROW = wezterm.nerdfonts.ple_lower_left_triangle
+        wezterm.on("format-tab-title", function(tab, tabs, panes, config, hover, max_width)
+          local background = "#c0caf5"
+          local foreground = "#32344a"
+          local edge_background = "none"
+          if tab.is_active then
+            background = "#9ece6a"
+            foreground = "#32344a"
+          end
+          local edge_foreground = background
+          local title = "  " .. wezterm.truncate_right(tab.active_pane.title, max_width - 1 .. "  "
+          return{
+            { Background = { Color = edge_background } },
+            { Foreground = { Color = edge_foreground } },
+            { Text = SOLID_LEFT_ARROW },
+            { Background = { Color = background } },
+            { Foreground = { Color = foreground } },
+            { Text = title },
+            { Background = { Color = edge_background } },
+            { Foreground = { Color = edge_foreground } },
+            { Text = SOLID_RIGHT_ARROW },
+          }
+        end)
+
+        config.font = wezterm.font(
+        "UDEV Gothic NF",
+        )
+        return config
+        
+      '';
     };
   };
 
