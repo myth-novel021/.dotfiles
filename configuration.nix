@@ -204,6 +204,7 @@
 
     nixvim = {
       enable = true;
+      nixpkgs.useGloalPackages = true;
       version.enableNixpkgsReleaseCheck = true;
       defaultEditor = true;
       viAlias = true;
