@@ -298,6 +298,7 @@
       ];
 
       opts = {
+        legacy_commands = false;
         fileencoding = "utf-8";
         encoding = "utf-8";
         hidden = true;
@@ -492,28 +493,30 @@
         obsidian = {
           enable = true;
           settings = {
-            disable_frontmatter = false;
+            frontmatter = {
+              enable = true;
+              func.__raw = ''
+                function(note)
+                  if note.metadata ~= nil and not vim.tbl_isempty(note.metadata) then
+                    return note.metadata
+                  end
+
+                  local out = { 
+                    title = note.title or "", 
+                    tags = {} 
+                  }
+
+                  if _G._last_obsidian_tags then
+                    out.tags = vim.fn.deepcopy(_G._last_obsidian_tags)
+                  end
+
+                  return out
+                end
+              '';
+            };
             note_id_func.__raw = ''
               function(title)
                 return tostring(os.date("%Y%m%d_%H%M%S"))
-              end
-            '';
-            note_frontmatter_func.__raw = ''
-              function(note)
-                if note.metadata ~= nil and not vim.tbl_isempty(note.metadata) then
-                  return note.metadata
-                end
-
-                local out = { 
-                  title = note.title or "", 
-                  tags = {} 
-                }
-
-                if _G._last_obsidian_tags then
-                  out.tags = vim.fn.deepcopy(_G._last_obsidian_tags)
-                end
-
-                return out
               end
             '';
             completion = {
