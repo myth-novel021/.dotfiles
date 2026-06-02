@@ -221,7 +221,7 @@ in
         }
         local SOLID_LEFT_ARROW = wezterm.nerdfonts.ple_lower_right_triangle
         local SOLID_RIGHT_ARROW = wezterm.nerdfonts.ple_lower_left_triangle
-        wezterm.on("format-tab-title", function(tab, tabs, panes, config, hover, max_width)
+        wezterm.on("format-tab-title", function(tab, tabs, panes, config, hover, max_width))
           local background = "#c0caf5"
           local foreground = "#32344a"
           local edge_background = "none"
