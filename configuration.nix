@@ -204,6 +204,9 @@
 
     nixvim = {
       enable = true;
+      nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [
+        "barbar.nvim"
+      ]; 
       nixpkgs.useGloalPackages = true;
       version.enableNixpkgsReleaseCheck = true;
       defaultEditor = true;
