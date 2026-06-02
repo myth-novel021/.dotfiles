@@ -492,7 +492,44 @@
         obsidian = {
           enable = true;
           settings = {
-            disable_frontmatter = true;
+            disable_frontmatter = false;
+            note_frontmatter_func.__raw = ''
+            function(note)
+              if note.metadata ~= nil and not vim.tbl_isempty(note.metadata) then
+                return nil
+              end 
+
+              local inherited_tags = {}
+              local status, obsidian = pcall(require, "obsidian")
+
+              if status then
+                local client = obsidian.get_client()
+                local current_note = client.current_note()
+
+                if current_note and current_note.tags and not vim.ibl_isempty(current_note.tags) then
+                  for _, tag in ipairs(current_note.tags) do 
+                    table.insert(inherited_tags, tag)
+                  end
+                end
+              end
+
+              if vim.tbl_isempty(inherited_tags) then
+                inherited_tags = note.tags or {}
+              end
+
+              local out = {
+                tags = note.tags,
+                title = note.title
+              }
+
+              if note.title then
+                note:add_alias(note.title)
+                out.aliases = note.aliases
+              end
+
+              return out
+            end
+            '';
             completion = {
               nvim_cmp = true;
             };
