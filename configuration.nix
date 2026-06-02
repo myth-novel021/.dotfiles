@@ -493,42 +493,28 @@
           enable = true;
           settings = {
             disable_frontmatter = false;
+            note_id_func.__raw = ''
+              function(title)
+                return tostring(os.date("%Y%m%d_%H%M%S"))
+              end
+            '';
             note_frontmatter_func.__raw = ''
-            function(note)
-              if note.metadata ~= nil and not vim.tbl_isempty(note.metadata) then
-                return nil
-              end 
-
-              local inherited_tags = {}
-              local status, obsidian = pcall(require, "obsidian")
-
-              if status then
-                local client = obsidian.get_client()
-                local current_note = client.current_note()
-
-                if current_note and current_note.tags and not vim.ibl_isempty(current_note.tags) then
-                  for _, tag in ipairs(current_note.tags) do 
-                    table.insert(inherited_tags, tag)
-                  end
+              function(note)
+                if note.metadata ~= nil and not vim.tbl_isempty(note.metadata) then
+                  return note.metadata
                 end
+
+                local out = { 
+                  title = note.title or "", 
+                  tags = {} 
+                }
+
+                if _G._last_obsidian_tags then
+                  out.tags = vim.fn.deepcopy(_G._last_obsidian_tags)
+                end
+
+                return out
               end
-
-              if vim.tbl_isempty(inherited_tags) then
-                inherited_tags = note.tags or {}
-              end
-
-              local out = {
-                tags = note.tags,
-                title = note.title
-              }
-
-              if note.title then
-                note:add_alias(note.title)
-                out.aliases = note.aliases
-              end
-
-              return out
-            end
             '';
             completion = {
               nvim_cmp = true;
@@ -550,6 +536,27 @@
               template = "diary.md";
             };
           };
+
+          extraConfigLua = ''
+            _G._last_obsidian_tags = {}
+
+            vim.api.nvim_create_autocmd({"BufEnter", "BufWritePost"}, {
+              pattern = "*.md",
+              callback = function()
+                local ok, obsidian = pcall(require, "obsidian")
+                if not ok then return end
+
+                local client = obsidian.get_client()
+                if not client then return end
+
+                -- 現在のバッファのノート情報を取得
+                local note = client:get_current_note()
+                if note and note.tags then
+                  _G._last_obsidian_tags = vim.fn.deepcopy(note.tags)
+                end
+              end,
+            })
+          '';
         };
       };
     };
