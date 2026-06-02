@@ -203,7 +203,6 @@
     zsh.enable = true;
 
     nixvim = {
-      nixpkgs.source = pkgs;
       enable = true;
       version.enableNixpkgsReleaseCheck = false;
       defaultEditor = true;
