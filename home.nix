@@ -28,7 +28,6 @@ in
     bottles-unwrapped
     fsearch
     qgis
-    android-studio-full
     dconf-editor
     nmap
     noisetorch
