@@ -298,7 +298,6 @@
       ];
 
       opts = {
-        legacy_commands = false;
         fileencoding = "utf-8";
         encoding = "utf-8";
         hidden = true;
