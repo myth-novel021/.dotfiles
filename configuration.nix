@@ -500,6 +500,7 @@
             legacy_commands = false;
             frontmatter = {
               enable = true;
+              /*
               func.__raw = ''
                 function(note)
                   if note.metadata ~= nil and not vim.tbl_isempty(note.metadata) then
@@ -518,6 +519,7 @@
                   return out
                 end
               '';
+              */
             };
             note_id_func.__raw = ''
               function(title)
@@ -544,7 +546,7 @@
               template = "diary.md";
             };
           };
-
+          /*
           extraConfigLua = ''
             _G._last_obsidian_tags = {}
 
@@ -565,6 +567,7 @@
               end,
             })
           '';
+          */
         };
       };
     };
