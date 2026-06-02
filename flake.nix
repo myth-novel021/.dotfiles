@@ -10,8 +10,6 @@
   outputs = {self, nixpkgs, nixpkgs-unstable, nixvim, home-manager}@inputs: {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
-      nixpkgs.config.allowUnfree = true;
-      nixpkgs-unstable.config.allowUnfree = true;
       specialArgs = { 
         inherit inputs;
       };

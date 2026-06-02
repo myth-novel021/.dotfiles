@@ -200,9 +200,10 @@
 
 
   programs = {
-      zsh.enable = true;
+    zsh.enable = true;
 
-      nixvim = {
+    nixvim = {
+      nixpkgs.source = pkgs;
       enable = true;
       version.enableNixpkgsReleaseCheck = false;
       defaultEditor = true;
