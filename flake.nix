@@ -19,7 +19,6 @@
 
         {
           nixpkgs.config.allowUnfree = true;
-          nixvim.config.allowUnfree = true;
         }
 
         home-manager.nixosModules.home-manager {
