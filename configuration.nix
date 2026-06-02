@@ -204,7 +204,7 @@
 
     nixvim = {
       enable = true;
-      version.enableNixpkgsReleaseCheck = false;
+      version.enableNixpkgsReleaseCheck = true;
       defaultEditor = true;
       viAlias = true;
       vimAlias = true;
