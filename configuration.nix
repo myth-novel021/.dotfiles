@@ -492,6 +492,7 @@
         obsidian = {
           enable = true;
           settings = {
+            legacy_commands = false;
             frontmatter = {
               enable = true;
               func.__raw = ''
