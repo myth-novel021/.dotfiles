@@ -133,7 +133,7 @@
   users.defaultUserShell = pkgs.zsh;
   users.users.rei = {
     isNormalUser = true;
-    extraGroups = ["wheel" "audio" "networkmanager" "kvm" "libvirtd" "docker"];
+    extraGroups = ["wheel" "audio" "networkmanager" "kvm" "libvirtd" "docker" "disk"];
   };
 
   environment.systemPackages = with pkgs; [
