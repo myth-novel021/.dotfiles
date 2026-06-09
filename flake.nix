@@ -5,11 +5,9 @@
     nixvim.url = "github:nix-community/nixvim";
     home-manager.url = "github:nix-community/home-manager/release-25.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
-    winapps.url = "github:winapps-org/winapps";
-    winapps.inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  outputs = {self, nixpkgs, nixpkgs-unstable, winapps, nixvim, home-manager}@inputs: 
+  outputs = {self, nixpkgs, nixpkgs-unstable, nixvim, home-manager}@inputs: 
   let
     system = "x86_64-linux";
 
@@ -34,20 +32,6 @@
           home-manager.users.rei = import ./home.nix;
         }
 
-        (
-          {
-            pkgs,
-            system ? pkgs.system,
-            ...
-          }:
-
-          {
-            environment.systemPackages = [
-              winapps.packages."${system}".winapps
-              winapps.packages."${system}".winapps-launcher
-            ];
-          }
-        )
       ];
     };
   };
