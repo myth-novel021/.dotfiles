@@ -26,6 +26,9 @@
   ];
 
   networking.networkmanager.enable = true;
+  networking.firewall = {
+    enable = true;
+  };
 
   time.timeZone = "Asia/Tokyo";
   
@@ -618,6 +621,7 @@
   };
 
   system.stateVersion = "25.05"; # Did you read the comment?
+
 
   nix = {
     settings = {
