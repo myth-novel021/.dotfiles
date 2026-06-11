@@ -502,7 +502,7 @@
           settings = {
             legacy_commands = false;
             frontmatter = {
-              enable = true;
+              enable = false;
               /*
               func.__raw = ''
                 function(note)
