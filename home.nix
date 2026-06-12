@@ -53,6 +53,7 @@ in
     poppler-utils
     git-lfs
     figlet
+    aria2
     
     #wine
     wineWowPackages.stable
