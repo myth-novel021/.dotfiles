@@ -82,7 +82,7 @@
         wayland.enable = true;
       };
     };
-    power-profiles-daemon.enable = true;
+    power-profiles-daemon.enable = false;
   };
 
 
