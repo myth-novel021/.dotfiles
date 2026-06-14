@@ -77,6 +77,7 @@
 
   services = {
     desktopManager.plasma6.enable = true;
+    power-profiles-daemon.enable = false;
   };
 
   boot.initrd.systemd.enable = true;
