@@ -177,10 +177,6 @@
     docker
     docker-compose
     freerdp
-    bluedevil
-    bluez-qt
-    pkgs.openobex
-    pkgs.obexftp
 
     # dependencies
     python313Packages.google
