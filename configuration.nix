@@ -79,6 +79,18 @@
     };
   };
 
+  environment.budgie.excludePackages = with pkgs; [
+    mate.mate-terminal
+    mate.mate-calc
+    mate.engrampa
+    mate.caja
+    mate.pluma
+    mate.eom
+    mate.atril
+    nemo
+    vlc
+  ];
+
   systemd.services."systemd-backlight@leds:asus::kbd_backlight.service".enable = lib.mkForce false;
 
   services.dbus.implementation = "dbus";
@@ -158,18 +170,6 @@
     python313Packages.pydbus
     python313Packages.pygobject3
     python313Packages.babel
-  ];
-
-  environment.budgie.excludePackages = with pkgs; [
-    mate.mate-terminal
-    mate.mate-calc
-    mate.engrampa
-    mate.caja
-    mate.pluma
-    mate.eom
-    mate.atril
-    nemo
-    vlc
   ];
 
   virtualisation.libvirtd = {
