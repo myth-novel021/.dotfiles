@@ -70,15 +70,20 @@
 
   hardware.bluetooth.enable = true;
 
-  services.xserver = {
-    enable = true;
-
-  };
-
   services = {
-    desktopManager.plasma6.enable = true;
-    power-profiles-daemon.enable = false;
+    desktopManager.plasma6 = {
+      enable = true;
+      enableQt5Integration = true;
+    };
+    displayManager = {
+      defaultSession = "plasma";
+      sddm = {
+        enable = true;
+        wayland.enable = true;
+      };
+    };
   };
+
 
   boot.initrd.systemd.enable = true;
   systemd.services.plasmalogin.serviceConfig.KeyringMode = "inherit";
