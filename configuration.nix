@@ -68,27 +68,47 @@
     };
   };
 
+  hardware.bluetooth.enable = true;
+
   services.xserver = {
     enable = true;
-    desktopManager.budgie = {
-      enable = true;
-      extraGSettingsOverrides = ''
-        [org.budgie.mutter]
-        experimental-features=['scale-monitor-framebuffer','xwayland0-native-scaling']
-      '';
+
+  };
+
+  services = {
+    desktopManager.plasma6.enable = true;
+    displayManager.plasma-login-manager.enable = true;
+  };
+
+  boot.initrd.systemd.enable = true;
+  systemd.services.plasmalogin.serviceConfig.KeyringMode = "inherit";
+  security.pam.services.plasmalogin-autologin.rules.auth = {
+    systemd_loadkey = {
+      order = 0;
+      control = "optional";
+      modulePath = "${pkgs.systemd}/lib/security/pam_systemd_loadkey.so";
+    };
+    plasmalogin = {
+      order = 1;
+      control = "include";
+      modulePath = "plasmalogin";
     };
   };
 
-  environment.budgie.excludePackages = with pkgs; [
-    mate.mate-terminal
-    mate.mate-calc
-    mate.engrampa
-    mate.caja
-    mate.pluma
-    mate.eom
-    mate.atril
-    nemo
-    vlc
+  environment.plasma6.excludePackages = with pkgs; [
+    aurorae
+    plasma-browser-integration
+    konsole
+    (lib.getBin qttools)
+    ark
+    elisa 
+    gwenview
+    okular
+    kate 
+    ktexteditor
+    khelpcenter
+    spectacle
+    ffmpegthumbs
   ];
 
   systemd.services."systemd-backlight@leds:asus::kbd_backlight.service".enable = lib.mkForce false;
@@ -157,6 +177,10 @@
     docker
     docker-compose
     freerdp
+    bluedevil
+    bluez-qt
+    pkgs.openobex
+    pkgs.obexftp
 
     # dependencies
     python313Packages.google
