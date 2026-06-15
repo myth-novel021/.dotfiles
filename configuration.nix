@@ -213,6 +213,7 @@
     freerdp
     xwayland
     xwayland-satellite
+    xrandr
 
     # dependencies
     python313Packages.google
