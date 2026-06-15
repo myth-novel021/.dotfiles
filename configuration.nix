@@ -212,6 +212,7 @@
     docker-compose
     freerdp
     xwayland
+    xwayland-satellite
 
     # dependencies
     python313Packages.google
