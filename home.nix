@@ -52,7 +52,6 @@ in
     virtualbox
     brave
     wireshark
-    albert
     
 
     #Command
