@@ -26,11 +26,9 @@ in
 
     # niri + noctalia
     swaybg
-    quickshell
     qt6Packages.qt6ct
     app2unit
     alacritty
-    fuzzel
     swaylock
     vicinae
 
