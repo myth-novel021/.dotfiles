@@ -121,6 +121,14 @@
 **/
 
   programs.niri.enable = true;
+  displayManager = {
+    defaultSession = "niri";
+    sddm = {
+      enable = true;
+      wayland.enable = true;
+    };
+  };
+  power-profiles-daemon.enable = false;
 
   systemd.services."systemd-backlight@leds:asus::kbd_backlight.service".enable = lib.mkForce false;
 
