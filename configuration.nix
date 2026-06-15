@@ -42,6 +42,7 @@
       fcitx5-mozc-ut
       fcitx5-gtk
     ];
+    fcitx5.waylandFrontend = true;
   };
 
   fonts = {
