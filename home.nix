@@ -22,6 +22,7 @@ in
 
 
 
+
   home.packages = (with pkgs; [
 
     # niri + noctalia
@@ -178,6 +179,7 @@ in
 
   programs = {
     swaylock.enable = true;
+    rofi.enable = true;
 
     starship = {
       enable = true;
