@@ -14,7 +14,23 @@ in
 
   home.username = "rei";
   home.homeDirectory = "/home/rei";
+  home.sessionVariables = {
+    "QT_QPA_PLATFORM" = "wayland;xcb";
+    "QT_QPA_PLATFORMTHEME" = "qt6ct";
+    "QT_AUTO_SCREEN_SCALE_FACTOR" = "1";
+  };
+
   home.packages = (with pkgs; [
+
+
+    # niri + noctalia
+    swaybg
+    quickshell
+    qt6Packages.qt6ct
+    app2unit
+    alacritty
+    fuzzel
+    swaylock
 
     # utils
     hunspell
@@ -33,7 +49,6 @@ in
     noisetorch
     copyq
     piper-tts
-    spacedrive
     virtualbox
     brave
     wireshark
@@ -113,7 +128,10 @@ in
     
     # utils
     winboat
-  ]);
+
+  ]) ++ [
+    inputs.noctalia.packages.${pkgs.system}.default
+  ];
 
 
   services.copyq.enable = true;

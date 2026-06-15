@@ -69,7 +69,8 @@
     };
   };
 
-  hardware.bluetooth.enable = true;
+
+/** plasma6 configs
 
   services = {
     desktopManager.plasma6 = {
@@ -117,6 +118,9 @@
     spectacle
     ffmpegthumbs
   ];
+**/
+
+  programs.niri.enable = true;
 
   systemd.services."systemd-backlight@leds:asus::kbd_backlight.service".enable = lib.mkForce false;
 
@@ -140,6 +144,8 @@
       rocmPackages.clr.icd
     ];
   };
+
+  hardware.bluetooth.enable = true;
 
   services.tlp = {
     enable = true;
