@@ -144,8 +144,13 @@
     gnome.gnome-keyring.enable = true;
   };
 
-  security.pam.services.login.enableGnomeKeyring = true;
+  security.pam.services = {
+    greetd.enableGnomeKeyring = true;
+    greetd-password.enableGnomeKeyring = true;
+    login.enableGnomeKeyring = true;
+  };
 
+  services.dbus.packages = [ pkgs.gnome-keyring pkgs.gcr];
 
   systemd.services."systemd-backlight@leds:asus::kbd_backlight.service".enable = lib.mkForce false;
 
