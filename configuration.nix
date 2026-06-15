@@ -140,7 +140,10 @@
         };
       };
     };
+    gnome.gnome-keyring.enable = true;
   };
+
+  security.pam.services.login.enableGnomeKeyring = true;
 
 
   systemd.services."systemd-backlight@leds:asus::kbd_backlight.service".enable = lib.mkForce false;
@@ -148,6 +151,8 @@
   services.dbus.implementation = "dbus";
 
   security.rtkit.enable = true;
+
+  services.dbus.enable = true;
 
   services.pipewire = {
     enable = true;
