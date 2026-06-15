@@ -22,6 +22,7 @@
       modules = [
         ./configuration.nix
         nixvim.nixosModules.nixvim
+        ./noctalia.nix
 
         {
           nixpkgs.config.allowUnfree = true;

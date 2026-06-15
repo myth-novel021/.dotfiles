@@ -1,4 +1,4 @@
-{ lib, pkgs, ... }:
+{ lib, pkgs, config, ... }:
 
 {
   imports =
@@ -121,6 +121,7 @@
 **/
 
   programs.niri.enable = true;
+
   services = {
     displayManager = {
       defaultSession = "niri";
@@ -129,8 +130,19 @@
         wayland.enable = true;
       };
     };
-    power-profiles-daemon.enable = false;
+    power-profiles-daemon.enable = true;
+    greetd = {
+      enable = true;
+      settings = {
+        default_session = {
+          command = "${config.programs.niri.package}/bin/niri-session";
+          user = "rei";
+        };
+      };
+    };
   };
+
+
   systemd.services."systemd-backlight@leds:asus::kbd_backlight.service".enable = lib.mkForce false;
 
   services.dbus.implementation = "dbus";

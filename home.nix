@@ -20,8 +20,9 @@ in
     "QT_AUTO_SCREEN_SCALE_FACTOR" = "1";
   };
 
-  home.packages = (with pkgs; [
 
+
+  home.packages = (with pkgs; [
 
     # niri + noctalia
     swaybg
@@ -31,6 +32,7 @@ in
     alacritty
     fuzzel
     swaylock
+    vicinae
 
     # utils
     hunspell
@@ -178,6 +180,8 @@ in
   };
 
   programs = {
+    swaylock.enable = true;
+
     starship = {
       enable = true;
       enableZshIntegration = true;
