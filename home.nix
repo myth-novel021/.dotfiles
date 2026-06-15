@@ -179,7 +179,7 @@ in
 
   programs = {
     swaylock.enable = true;
-    rofi.enable = true;
+    fuzzel.enable = true;
 
     starship = {
       enable = true;
