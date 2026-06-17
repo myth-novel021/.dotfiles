@@ -162,6 +162,8 @@
 
   services.upower.enable = true;
 
+  services.tuned.enable = true;
+
   services.pipewire = {
     enable = true;
     pulse.enable = true;
