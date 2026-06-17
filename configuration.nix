@@ -150,6 +150,8 @@
     login.enableGnomeKeyring = true;
   };
 
+  security.polkit.enable = true;
+
   services.dbus.packages = [ pkgs.gnome-keyring pkgs.gcr];
 
   systemd.services."systemd-backlight@leds:asus::kbd_backlight.service".enable = lib.mkForce false;
