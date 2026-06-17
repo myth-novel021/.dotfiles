@@ -218,6 +218,7 @@ in
 
     wezterm = {
       enable = true;
+      /**
       extraConfig = ''
         local wezterm = require("wezterm")
         local config = wezterm.config_builder()
@@ -238,6 +239,7 @@ in
         }
         return config
       '';
+      **/
     };
   };
 
