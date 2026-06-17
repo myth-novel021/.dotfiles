@@ -51,6 +51,7 @@ in
     piper-tts
     virtualbox
     wireshark
+    brave
     
 
     #Command
