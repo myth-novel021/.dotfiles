@@ -183,6 +183,7 @@
 
   hardware.bluetooth.enable = true;
 
+/**
   services.tlp = {
     enable = true;
     settings = {
@@ -210,6 +211,7 @@
  
     };
   };   
+  **/
 
   users.defaultUserShell = pkgs.zsh;
   users.users.rei = {
