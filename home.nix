@@ -229,6 +229,22 @@ in
         config.color_scheme = 'tokyonight-storm'
         config.window_decorations = "RESIZE"
         config.hide_tab_bar_if_only_one_tab = true
+        config.font = wezterm.font("UDEV Gothic NFLG", {weight="Regular", stretch="Normal", style="Normal"})
+        config.window_padding = {
+          left = 0, 
+          right = 0, 
+          top = 0, 
+          bottom = 0,
+        }
+        return config
+      '';
+    };
+  };
+
+  home.stateVersion = "25.11";
+  programs.home-manager.enable = true;
+}
+        /**
         config.window_frame = {
           inactive_titlebar_bg = "none",
           active_titlebar_bg = "none",
@@ -266,13 +282,4 @@ in
             { Text = SOLID_RIGHT_ARROW },
           }
         end)
-        config.font = wezterm.font("UDEV Gothic NFLG", {weight="Regular", stretch="Normal", style="Normal"})
-        return config
-        
-      '';
-    };
-  };
-
-  home.stateVersion = "25.11";
-  programs.home-manager.enable = true;
-}
+        **/
