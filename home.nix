@@ -51,9 +51,6 @@ in
     piper-tts
     virtualbox
     wireshark
-    (brave.override {
-      commandLineArgs = "--password-store=basic";
-     })
     
 
     #Command
