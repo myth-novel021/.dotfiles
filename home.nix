@@ -50,8 +50,10 @@ in
     copyq
     piper-tts
     virtualbox
-    brave
     wireshark
+    (brave.override {
+      commandLineArgs = "--password-store=basic";
+     })
     
 
     #Command
