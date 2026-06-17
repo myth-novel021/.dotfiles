@@ -218,7 +218,7 @@ in
 
     wezterm = {
       enable = true;
- /**     extraConfig = ''
+      extraConfig = ''
         local wezterm = require("wezterm")
         local config = wezterm.config_builder()
 
@@ -269,7 +269,7 @@ in
         config.font = wezterm.font("UDEV Gothic NFLG", {weight="Regular", stretch="Normal", style="Normal"})
         return config
         
-      '';**/
+      '';
     };
   };
 
