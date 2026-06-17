@@ -172,6 +172,8 @@
     jack.enable = true;
   };
 
+  programs.cpu-screen-recorder.enable = true;
+
   services.libinput.enable = true;
 
   hardware.graphics = {
