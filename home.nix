@@ -75,7 +75,7 @@ in
     aria2
     
     #wine
-    wineWowPackages.stable
+    wineWow64Packages.stable
     winetricks
 
     #media
@@ -246,7 +246,7 @@ in
     };
   };
 
-  home.stateVersion = "25.11";
+  home.stateVersion = "26.05";
   programs.home-manager.enable = true;
 }
         /**

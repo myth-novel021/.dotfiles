@@ -3,7 +3,7 @@
     programs.nixvim = {
       enable = true;
       nixpkgs.useGlobalPackages = true;
-      version.enableNixpkgsReleaseCheck = true;
+      version.enableNixpkgsReleaseCheck = false;
       defaultEditor = true;
       viAlias = true;
       vimAlias = true;
@@ -320,9 +320,6 @@
                 return tostring(os.date("%Y%m%d_%H%M%S"))
               end
             '';
-            completion = {
-              nvim_cmp = true;
-            };
             workspaces = [
               {
                 name = "default";
