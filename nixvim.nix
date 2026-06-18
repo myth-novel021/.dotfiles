@@ -198,7 +198,6 @@
         telescope.enable = true;
         treesitter = {
           enable = true;
-          ensureInstalled = "all";
           grammarPackages = with pkgs.vimPlugins.nvim-treesitter-parsers; [
             zsh
             yaml
