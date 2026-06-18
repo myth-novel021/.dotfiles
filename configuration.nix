@@ -188,7 +188,7 @@
     enable = true;
     extraPackages = with pkgs; [
       rocmPackages.clr.icd
-      ibva-vdpau-driver
+      libva-vdpau-driver
       ];
   };
 
