@@ -188,8 +188,8 @@
     enable = true;
     extraPackages = with pkgs; [
       rocmPackages.clr.icd
-      vaapiVdpau
-    ];
+      ibva-vdpau-driver
+      ];
   };
 
   hardware.bluetooth.enable = true;
