@@ -6,7 +6,7 @@
     home-manager.url = "github:nix-community/home-manager/release-25.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     noctalia.url = "github:noctalia-dev/noctalia-shell";
-    noctalia.inputs.nixpkgs.follows = "nixpkgs-unstable";
+    noctalia.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = {self, nixpkgs, nixpkgs-unstable, nixvim, noctalia, home-manager}@inputs: 
