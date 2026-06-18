@@ -131,7 +131,7 @@
         wayland.enable = true;
       };
     };
-    power-profiles-daemon.enable = false;
+
     greetd = {
       enable = true;
       settings = {
@@ -188,6 +188,7 @@
     enable = true;
     extraPackages = with pkgs; [
       rocmPackages.clr.icd
+      vaapiVdpau
     ];
   };
 
