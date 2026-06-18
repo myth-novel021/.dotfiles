@@ -31,6 +31,7 @@ in
     qt6Packages.qt6ct
     app2unit
     swaylock
+    nautilus
 
     # utils
     hunspell

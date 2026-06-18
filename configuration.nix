@@ -152,7 +152,7 @@
 
   security.polkit.enable = true;
 
-  services.dbus.packages = [ pkgs.gnome-keyring pkgs.gcr pkgs.xdg-desktop-portal pkgs.xdg-desktop-portal-gtk ];
+  services.dbus.packages = [ pkgs.gnome-keyring pkgs.gcr pkgs.xdg-desktop-portal pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
 
   systemd.services."systemd-backlight@leds:asus::kbd_backlight.service".enable = lib.mkForce false;
 
@@ -169,7 +169,8 @@
   xdg.portal = {
     enable = true;
     extraPortals = [ pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
-    config.common.default = "*";
+    config.common.default = ["gnome"];
+    "org.freedesktop.impl.portal.FileChooser" = ["gtk"];
   };
 
   services.pipewire = {
@@ -181,6 +182,12 @@
   };
 
   programs.gpu-screen-recorder.enable = true;
+  security.wrappers.gpu-screen-recorder = {
+    owner = "root";
+    group = "root";
+    capabilities = "cap_sys_admin+ep";
+    source = "${pkgs.gpu-screen-recorder}/bin/gpu-screen-recorder";
+  };
 
   services.libinput.enable = true;
 
