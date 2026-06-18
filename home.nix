@@ -134,7 +134,7 @@ in
     winboat
 
   ]) ++ [
-    inputs.noctalia.packages.${unstable.stdenv.hostPlatform.system}.default
+    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
 
