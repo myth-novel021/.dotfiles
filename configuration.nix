@@ -164,6 +164,11 @@
 
   services.tuned.enable = true;
 
+  xdg.portal = {
+    enable = true;
+    extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+    config.common.default = "*";
+  };
 
   services.pipewire = {
     enable = true;
@@ -184,6 +189,7 @@
   };
 
   hardware.bluetooth.enable = true;
+
 
 /**
   services.tlp = {
