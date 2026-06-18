@@ -5,7 +5,7 @@
       nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [
         "barbar.nvim"
       ]; 
-      nixpkgs.useGloalPackages = true;
+      nixpkgs.useGlobalPackages = true;
       version.enableNixpkgsReleaseCheck = true;
       defaultEditor = true;
       viAlias = true;
