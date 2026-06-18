@@ -162,11 +162,6 @@
 
   services.tuned.enable = true;
 
-  programs.gpu-screen-recorder = {
-    enable = true;
-    package = [ pkgs.gpu-screen-recorder ];
-  };
-
 /**
   xdg.portal = {
     enable = true;
