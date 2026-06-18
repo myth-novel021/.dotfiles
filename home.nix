@@ -32,6 +32,7 @@ in
     app2unit
     swaylock
     nautilus
+    gpu-screen-recorder
     gpu-screen-recorder-gtk
 
     # utils
@@ -131,8 +132,6 @@ in
     
     # utils
     winboat
-    gpu-screen-recorder
-    gpu-screen-recorder-gtk
 
   ]) ++ [
     inputs.noctalia.packages.${unstable.system}.default
