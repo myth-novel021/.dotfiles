@@ -162,6 +162,8 @@
 
   services.tuned.enable = true;
 
+  programs.gpu-screen-recorder.enable = true;
+
 /**
   xdg.portal = {
     enable = true;
@@ -174,7 +176,6 @@
 
   services.dbus.packages = [ pkgs.gnome-keyring pkgs.gcr pkgs.xdg-desktop-portal pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
 
-  programs.gpu-screen-recorder.enable = true;
   security.wrappers.gpu-screen-recorder = {
     owner = "root";
     group = "root";
