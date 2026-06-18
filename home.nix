@@ -31,6 +31,8 @@ in
     qt6Packages.qt6ct
     app2unit
     swaylock
+    gpu-screen-recorder
+    gpu-screen-recorder-gtk
 
     # utils
     hunspell
