@@ -32,6 +32,7 @@ in
     app2unit
     swaylock
     gpu-screen-recorder
+    gpu-screen-recorder-gtk
 
     # utils
     hunspell
