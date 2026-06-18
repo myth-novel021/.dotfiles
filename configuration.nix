@@ -170,7 +170,7 @@
     enable = true;
     extraPortals = [ pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
     config.common.default = ["gnome"];
-    "org.freedesktop.impl.portal.FileChooser" = ["gtk"];
+    config.common."org.freedesktop.impl.portal.FileChooser" = ["gtk"];
   };
 
   services.pipewire = {
