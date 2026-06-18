@@ -164,6 +164,8 @@
 
   services.tuned.enable = true;
 
+  programs.gpu-screen-recorder.enable = true;
+
   services.pipewire = {
     enable = true;
     pulse.enable = true;
