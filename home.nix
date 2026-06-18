@@ -129,6 +129,8 @@ in
     
     # utils
     winboat
+    gpu-screen-recorder
+    gpu-screen-recorder-gtk
 
   ]) ++ [
     inputs.noctalia.packages.${unstable.system}.default
