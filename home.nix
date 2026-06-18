@@ -133,7 +133,7 @@ in
     winboat
 
   ]) ++ [
-    inputs.noctalia.packages.${pkgs.system}.default
+    inputs.noctalia.packages.${unstable.system}.default
   ];
 
 
