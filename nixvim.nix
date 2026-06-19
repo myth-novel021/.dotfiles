@@ -12,7 +12,7 @@
 
       colorschemes.catppuccin = {
         enable = true;
-        package = [ pkgs.vimPlugins.catppuccin-nvim ];
+        package = pkgs.vimPlugins.catppuccin-nvim;
         settings.flavour = "macchiato";
       };
 
