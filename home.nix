@@ -126,6 +126,7 @@ in
 
     # entertainment
     discord
+    webcord
 
     #dependecies
   ]) ++ (with unstable; [
