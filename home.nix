@@ -57,6 +57,7 @@ in
     (brave.override {
       commandLineArgs = "--password-store=basic";
      })
+    chromium
     
 
     #Command
