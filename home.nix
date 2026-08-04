@@ -58,6 +58,7 @@ in
       commandLineArgs = "--password-store=basic";
      })
     chromium
+    easyeffects
     
 
     #Command
