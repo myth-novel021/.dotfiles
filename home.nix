@@ -91,6 +91,7 @@ in
     yazi
     bottom
     taskwarrior3
+    ghostty
 
     # programing-lang
     rustup
