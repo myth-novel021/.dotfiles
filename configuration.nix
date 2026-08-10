@@ -205,7 +205,7 @@
 
   hardware.graphics = {
     enable = true;
-    enable23Bit = true;
+    enable32Bit = true;
     extraPackages = with pkgs; [
       rocmPackages.clr.icd
       libva-vdpau-driver
