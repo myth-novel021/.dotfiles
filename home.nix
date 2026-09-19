@@ -110,6 +110,7 @@ in
     blender
     zrythm
     ardour
+    reaper
     vital
     musescore
     inkscape-with-extensions
