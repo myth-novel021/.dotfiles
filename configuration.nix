@@ -264,6 +264,7 @@
     xwayland
     xwayland-satellite
     xrandr
+    dpkg
 
     # dependencies
     python313Packages.google
