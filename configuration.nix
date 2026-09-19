@@ -5,6 +5,7 @@
     [
       ./hardware-configuration.nix
       ./nixvim.nix
+      ./nix-ld.nix
     ];
 
   boot.loader.systemd-boot.enable = true;

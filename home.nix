@@ -60,6 +60,7 @@ in
     chromium
     easyeffects
     
+    
 
     #Command
     zip
