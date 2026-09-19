@@ -170,7 +170,7 @@
           libxcb-wm
           libxcb-image
           libxcb-keysyms
-          libxcb-renderutil
+          libxcb-render-util
           
         ];
 
