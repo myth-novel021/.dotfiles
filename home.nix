@@ -109,6 +109,7 @@ in
     audacity
     blender
     zrythm
+    ardour
     vital
     musescore
     inkscape-with-extensions
