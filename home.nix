@@ -80,7 +80,6 @@ in
     #wine
     wineWow64Packages.stable
     wineWow64Packages.yabridge
-    winePackages.yabridge
     winetricks
 
     #media
