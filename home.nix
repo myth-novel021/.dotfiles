@@ -79,7 +79,6 @@ in
     
     #wine
     wineWow64Packages.stable
-    winePackages.yabridge
     winetricks
 
     #media
