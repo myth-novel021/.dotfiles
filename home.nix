@@ -80,6 +80,8 @@ in
     #wine
     wineWow64Packages.stable
     winetricks
+    yabridge
+    yabridgectl
 
     #media
     obs-studio
