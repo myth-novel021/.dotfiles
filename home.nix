@@ -4,6 +4,7 @@ let
   unstable = import inputs.nixpkgs-unstable {
     system = "x86_64-linux";
     config.allowUnfree = true;
+    config.allowInsecure = true;
   };
 in
 {
@@ -19,11 +20,6 @@ in
     "QT_QPA_PLATFORMTHEME" = "qt6ct";
     "QT_AUTO_SCREEN_SCALE_FACTOR" = "1";
   };
-
-  nixpkgs.config.permittedInsecurePackages = [
-    "electron-41.9.1"
-  ];
-
 
   home.packages = (with pkgs; [
 
