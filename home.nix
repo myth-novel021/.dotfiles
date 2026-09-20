@@ -135,6 +135,13 @@ in
     prismlauncher
 
     #dependecies
+
+    alsa-lib
+    fontconfig
+    freetype
+    curl
+    stdenv.cc.cc.all
+
   ]) ++ (with unstable; [
     
     # utils
