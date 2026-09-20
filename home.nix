@@ -140,7 +140,7 @@ in
     fontconfig
     freetype
     curl
-    stdenv.cc.cc.all
+    stdenv.cc.cc
 
   ]) ++ (with unstable; [
     
