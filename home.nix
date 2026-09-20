@@ -20,7 +20,9 @@ in
     "QT_AUTO_SCREEN_SCALE_FACTOR" = "1";
   };
 
-
+  nixpkgs.config.permittedInsecurePackages = [
+    "electron-41.9.1"
+  ];
 
 
   home.packages = (with pkgs; [
