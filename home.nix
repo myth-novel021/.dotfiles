@@ -55,6 +55,7 @@ in
       commandLineArgs = "--password-store=basic";
      })
     chromium
+    firefox
     easyeffects
     
     
