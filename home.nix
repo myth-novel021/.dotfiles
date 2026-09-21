@@ -74,6 +74,7 @@ in
     git-lfs
     figlet
     aria2
+    patchelf
     
     #wine
     wineWow64Packages.stable
