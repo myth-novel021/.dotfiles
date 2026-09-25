@@ -37,7 +37,6 @@ in
     hunspellDicts.en_US-large
     flameshot
     dconf-editor
-#    realvnc-vnc-viewer
     gnome-tweaks
     yt-dlp
     jamesdsp-pulse
@@ -57,7 +56,6 @@ in
     chromium
     firefox
     easyeffects
-    realvnc-vnc-viewer
     
     
 
