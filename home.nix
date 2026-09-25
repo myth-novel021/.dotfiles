@@ -56,8 +56,7 @@ in
     chromium
     firefox
     easyeffects
-    
-    
+    tigervnc
 
     #Command
     zip
