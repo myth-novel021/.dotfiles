@@ -57,6 +57,7 @@ in
     chromium
     firefox
     easyeffects
+    realvnc-vnc-viewer
     
     
 
