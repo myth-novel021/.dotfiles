@@ -118,6 +118,7 @@ in
     krita
     fontforge
     xournalpp
+    friction-graphics
     
     # work
     libreoffice
