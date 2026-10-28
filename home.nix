@@ -132,7 +132,6 @@ in
 
     # entertainment
     discord
-    webcord
     prismlauncher
 
     #dependecies
