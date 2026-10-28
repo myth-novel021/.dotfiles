@@ -12,8 +12,7 @@
   boot.loader.efi.canTouchEfiVariables = true;
   boot.kernelPackages = pkgs.linuxPackages_zen;
   boot.kernelParams = ["acpi_mask_gpe=0x04" "amdgpu.dcdebugmask=0x600" "amdgpu.sg_display=0" "video=DP-7:2560x1600@60"]; 
-  boot.kernelModules = ["uinput"];
-
+  boot.kernelModules = ["uinput" "vboxdrv" "vboxnetadp" "vboxnetflt"];
 
   nixpkgs.overlays = [
     (self: super: {
@@ -311,6 +310,11 @@
     };
     onBoot = "ignore";
     onShutdown = "shutdown";
+  };
+
+  virtualisation.virtualbox.guest = {
+    enable = true;
+    draganddrop = true;
   };
 
   virtualisation.docker = {
