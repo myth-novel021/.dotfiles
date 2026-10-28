@@ -286,6 +286,7 @@
     xwayland-satellite
     xrandr
     dpkg
+    qemu_full
 
     # dependencies
     python313Packages.google
@@ -311,6 +312,8 @@
     onBoot = "ignore";
     onShutdown = "shutdown";
   };
+
+  systemd.tmpfiles.rules = [ "L+ /var/lib/qemu/firmware - - - - ${pkgs.qemu}/share/qemu/firmware" ];
 
   virtualisation.virtualbox.guest = {
     enable = true;
