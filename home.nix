@@ -113,7 +113,6 @@ in
     vital
     musescore
     inkscape-with-extensions
-    davinci-resolve
     gimp3-with-plugins
     krita
     fontforge
