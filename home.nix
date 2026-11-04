@@ -33,6 +33,7 @@ in
     gpu-screen-recorder-gtk
 
     # utils
+    tesseract
     hunspell
     hunspellDicts.en_US-large
     flameshot
