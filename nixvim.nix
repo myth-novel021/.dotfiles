@@ -126,6 +126,7 @@
       };
 
       plugins = {
+        csvview.enable = true;
         lsp-lines.enable = true;
         trouble = {
           enable = true;
