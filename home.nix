@@ -33,6 +33,7 @@ in
     gpu-screen-recorder-gtk
 
     # utils
+    qrencode
     tesseract
     hunspell
     hunspellDicts.en_US-large
