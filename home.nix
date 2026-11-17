@@ -34,6 +34,8 @@ in
 
     # utils
     qrencode
+    grim
+    slurp
     tesseract
     hunspell
     hunspellDicts.en_US-large
