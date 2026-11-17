@@ -258,6 +258,14 @@ in
       '';
       **/
     };
+    obsidian = {
+      enable = true;
+      caults.notes.target = "~/Documents/Obsidian/";
+      defaultSettings.app = {
+        alwaysUpdateLinks = true;
+        spellcheck = true;
+      };
+    };
   };
 
   home.stateVersion = "25.11";
