@@ -125,7 +125,6 @@ in
     libreoffice
     vimPlugins.typst-preview-nvim
     notion-app
-    obsidian
 
     # typst
     typst
