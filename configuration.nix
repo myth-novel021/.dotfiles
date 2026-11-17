@@ -186,9 +186,7 @@
 
   services.tuned.enable = true;
 
-  services.asusd.enable = true;
-
-  services.power-profiles-daemon.enable = false;
+  
 
   xdg.portal = {
     enable = true;
@@ -244,35 +242,40 @@
   hardware.bluetooth.enable = true;
 
 
-/**
+
   services.tlp = {
     enable = true;
+    pd.enable = true;
+
     settings = {
-  
-      RADEON_DPM_STATE_ON_AC = "performance";
-      RADEON_DPM_STATE_ON_BAT = "balanced";
+      # AC時はBalanced、バッテリー時はPower Saver
+      TLP_PROFILE_AC = "BAL";
+      TLP_PROFILE_BAT = "SAV";
+      TLP_AUTO_SWITCH = 2;
 
-      PLATFORM_PROFILE_ON_BAT = "low-power";
+      CPU_ENERGY_PERF_POLICY_ON_PRF = "balance_performance";
+      CPU_ENERGY_PERF_POLICY_ON_BAL = "power";
+      CPU_ENERGY_PERF_POLICY_ON_SAV = "power";
 
-      CPU_SCALING_GOVERNOR_ON_AC = "performance";
-      CPU_SCALING_GOVERNOR_ON_BAT = "powersave";
-   
-      CPU_ENERGY_PERF_POLICY_ON_BAT = "power";
-      CPU_ENERGY_PERF_POLICY_ON_AC = "performance";
+      CPU_BOOST_ON_PRF = 1;
+      CPU_BOOST_ON_BAL = 1;
+      CPU_BOOST_ON_SAV = 0;
 
-      CPU_MIN_PERF_ON_AC = 0;
-      CPU_MAX_PERF_ON_AC = 100;
-      CPU_MIN_PERF_ON_BAT = 0;
-      CPU_MAX_PERF_ON_BAT = 50;
+      WIFI_PWR_ON_PRF = "off";
+      WIFI_PWR_ON_BAL = "on";
+      WIFI_PWR_ON_SAV = "on";
 
-      START_CHARGE_THRESH_BAT0 = 80;
-      STOP_CHARGE_THRESH_BAT0 = 95; 
-      START_CHARGE_THRESH_BAT1 = 80;
-      STOP_CHARGE_THRESH_BAT1 = 95; 
- 
+      RUNTIME_PM_ON_PRF = "auto";
+      RUNTIME_PM_ON_BAL = "auto";
+      RUNTIME_PM_ON_SAV = "auto";
     };
-  };   
-  **/
+  };
+
+  # PPDとの二重管理を防ぐ
+  services.power-profiles-daemon.enable = false;
+
+  # TLPと競合するCPU制御デーモンは使わない
+  services.auto-cpufreq.enable = false;
 
   users.defaultUserShell = pkgs.zsh;
   users.users.rei = {
