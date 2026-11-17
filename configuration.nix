@@ -244,13 +244,12 @@
     pd.enable = true;
 
     settings = {
-      # AC時はBalanced、バッテリー時はPower Saver
       TLP_PROFILE_AC = "BAL";
       TLP_PROFILE_BAT = "SAV";
       TLP_AUTO_SWITCH = 2;
 
-      CPU_ENERGY_PERF_POLICY_ON_PRF = "balance_performance";
-      CPU_ENERGY_PERF_POLICY_ON_BAL = "power";
+      CPU_ENERGY_PERF_POLICY_ON_AC = "performance";
+      CPU_ENERGY_PERF_POLICY_ON_BAT = "power";
       CPU_ENERGY_PERF_POLICY_ON_SAV = "power";
 
       CPU_BOOST_ON_PRF = 1;
@@ -267,10 +266,8 @@
     };
   };
 
-  # PPDとの二重管理を防ぐ
   services.power-profiles-daemon.enable = false;
 
-  # TLPと競合するCPU制御デーモンは使わない
   services.auto-cpufreq.enable = false;
 
   users.defaultUserShell = pkgs.zsh;
