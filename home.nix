@@ -260,7 +260,7 @@ in
     };
     obsidian = {
       enable = true;
-      caults.notes.target = "~/Documents/Obsidian/";
+      vaults.notes.target = "~/Documents/Obsidian/";
       defaultSettings.app = {
         alwaysUpdateLinks = true;
         spellcheck = true;
