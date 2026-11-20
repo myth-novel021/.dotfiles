@@ -14,17 +14,17 @@
   boot.kernelParams = ["acpi_mask_gpe=0x04" "amdgpu.dcdebugmask=0x600" "amdgpu.sg_display=0" "video=DP-7:2560x1600@60"]; 
   boot.kernelModules = ["uinput"];
 
-  nixpkgs.overlays = [
-    (self: super: {
-      linux-firmware = super.linux-firmware.overrideAttrs (oldAttrs: {
-        version = "20250410";
-        src = pkgs.fetchzip {
-          url = "https://cdn.kernel.org/pub/linux/kernel/firmware/linux-firmware-20250410.tar.xz ";
-          hash = "sha256-aQdEl9+7zbNqWSII9hjRuPePvSfWVql5u5TIrGsa+Ao=";
-        };
-      });
-    })
-  ];
+  # nixpkgs.overlays = [
+  #   (self: super: {
+  #     linux-firmware = super.linux-firmware.overrideAttrs (oldAttrs: {
+  #       version = "20250410";
+  #       src = pkgs.fetchzip {
+  #         url = "https://cdn.kernel.org/pub/linux/kernel/firmware/linux-firmware-20250410.tar.xz ";
+  #         hash = "sha256-aQdEl9+7zbNqWSII9hjRuPePvSfWVql5u5TIrGsa+Ao=";
+  #       };
+  #     });
+  #   })
+  # ];
 
   networking.networkmanager.enable = true;
   networking.firewall = {
