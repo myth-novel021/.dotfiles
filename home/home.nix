@@ -1,10 +1,11 @@
-{ inputs, pkgs, user, host ? user, ... }:
+{ pkgs, config, host, conf, name, ... }:
 
+let
 {
-  imports = map( package: ./components/${package}.nix ) user.package;
+  imports = map( package: ./components/${package}.nix ) conf.${name}.package;
 
-  home.username = user.name;
-  home.homeDirectory = "/home/${user.name}";
+  home.username = name;
+  home.homeDirectory = "/home/${name}";
 
   home.stateVersion = host.stateVersion;
 

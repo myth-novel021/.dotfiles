@@ -1,29 +1,22 @@
-{ lib, host, inputs, ... }:
+{ lib, host, conf, inputs, ... }:
 
 
 let
-  hosts = import ../../hosts/host-config.nix;
-
   mkUserConf = username:
     let
-      user = hosts.${username};
+      name = username;
+    in
+    {
+      users.users.${name} = {
+        inherit (conf.name) isNormalUser extraGroups;
+      };
 
-    in {
-      users.users.${user.name} = {
-        inherit (user) isNormalUser extraGroups;
-      };
-      
-      home-manager = {
-        extraSpecialArgs = { inherit inputs host; };
-        users.${user.name} = {
-          _module.args = { inherit user; };
-        imports = [ ../../home/home.nix ];
-      };
+      home-manager.users.${name} = { pkgs, lib, host, conf, inputs, name, ... }@args:
+        import ../../home/home.nix; 
     };
-  };
         
 in {
-  imports = (map (username: mkUserConf username) host.users);
+  imports = map mkUserConf host.users;
 
   users.mutableUsers = true;
   security.sudo = {
@@ -34,6 +27,7 @@ in {
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
+    extraSpecialArgs = { inherit host conf inputs; };
   };
 }
 

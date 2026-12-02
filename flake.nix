@@ -32,16 +32,16 @@
   }: 
 
   let
-    hosts = import ./hosts/host-config.nix;
+    conf = import ./hosts/host-config.nix;
     
     mkHost = name:
       let
-        host = hosts.${name};
+        host = conf.${name};
 
       in
       nixpkgs.lib.nixosSystem {
         system = host.system;
-        specialArgs = { inherit inputs host; };
+        specialArgs = { inherit inputs host conf; };
         
         modules = [
           ./hosts/${host.name}/configuration.nix
@@ -53,13 +53,12 @@
 
     mkHMHost = name: 
       let
-        host = hosts.${name};
-
+        host = conf.${name};
       in
       home-manager.lib.homeManagerConfiguration {
-        extraSpecialArgs = { inherit inputs host; };
+        extraSpecialArgs = { inherit inputs name conf; };
         modules = [
-          ./home/${host.name}.nix
+          ./home/home.nix
         ];
       };
 
